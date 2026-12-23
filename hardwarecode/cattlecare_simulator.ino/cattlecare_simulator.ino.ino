@@ -2,8 +2,8 @@
 
 #include <ESP8266WiFi.h>
 #include <ESP8266HTTPClient.h>
-const char* ssid = "Rahul Home";
-const char* password = "nahipatta";
+const char* ssid = "Rahul's Phone";
+const char* password = "1to9itis";
 
 // CHANGE THIS TO YOUR PC'S IP ADDRESS
 const char* API_URL =
